@@ -1,0 +1,4 @@
+opencv-python
+python-chess
+stockfish
+tensorflow # or pytorch, depending on preference
